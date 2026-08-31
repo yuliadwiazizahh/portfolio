@@ -1,0 +1,1606 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Yulia Dwi Azizah | Forestry Portfolio</title>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap"
+        rel="stylesheet"
+    >
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        forest: "#28483B",
+                        darkforest: "#19352A",
+                        moss: "#65745D",
+                        cream: "#F4F1E8",
+                        gold: "#A58A55",
+                        navy: "#1E2925"
+                    },
+
+                    fontFamily: {
+                        sans: ["DM Sans", "sans-serif"],
+                        display: ["Playfair Display", "serif"]
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background: #F4F1E8;
+            color: #1E2925;
+            font-family: "DM Sans", sans-serif;
+        }
+
+        .display-font {
+            font-family: "Playfair Display", serif;
+        }
+
+        .contour {
+            background-image:
+                repeating-radial-gradient(
+                    ellipse at center,
+                    transparent 0,
+                    transparent 30px,
+                    rgba(40,72,59,.05) 31px,
+                    transparent 32px
+                );
+        }
+
+        .photo-hover {
+            transition: transform .4s ease, box-shadow .4s ease;
+        }
+
+        .photo-hover:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 18px 40px rgba(30,41,37,.12);
+        }
+
+        .photo-hover img {
+            transition: transform .6s ease;
+        }
+
+        .photo-hover:hover img {
+            transform: scale(1.04);
+        }
+
+        .gold-line {
+            width: 48px;
+            height: 2px;
+            background: #A58A55;
+        }
+
+    </style>
+</head>
+
+
+<body>
+
+
+<!-- ====================================================== -->
+<!-- NAVBAR -->
+<!-- ====================================================== -->
+
+<header class="fixed top-0 left-0 right-0 z-50 bg-cream/90 backdrop-blur border-b border-forest/10">
+
+    <div class="max-w-7xl mx-auto px-6 lg:px-10 h-20 flex items-center justify-between">
+
+        <a href="#home" class="flex items-center gap-3">
+
+            <div class="w-10 h-10 bg-forest text-white flex items-center justify-center">
+                <i data-lucide="trees" class="w-5 h-5"></i>
+            </div>
+
+            <div>
+                <p class="font-semibold text-forest">
+                    Yulia Dwi Azizah
+                </p>
+
+                <p class="text-[10px] uppercase tracking-[.2em] text-navy/50">
+                    Forestry & Environment
+                </p>
+            </div>
+
+        </a>
+
+
+        <nav class="hidden md:flex items-center gap-8 text-sm text-navy/70">
+
+            <a href="#about" class="hover:text-forest transition">
+                About
+            </a>
+
+            <a href="#experience" class="hover:text-forest transition">
+                Experience
+            </a>
+
+            <a href="#projects" class="hover:text-forest transition">
+                Projects
+            </a>
+
+            <a href="#skills" class="hover:text-forest transition">
+                Skills
+            </a>
+
+            <a href="#contact" class="hover:text-forest transition">
+                Contact
+            </a>
+
+        </nav>
+
+
+        <a
+            href="#contact"
+            class="hidden md:inline-flex items-center gap-2 bg-forest text-white px-5 py-2.5 text-sm hover:bg-darkforest transition"
+        >
+            Let's Connect
+
+            <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+        </a>
+
+    </div>
+
+</header>
+
+
+
+<!-- ====================================================== -->
+<!-- HERO -->
+<!-- ====================================================== -->
+
+<section
+    id="home"
+    class="min-h-screen pt-28 flex items-center relative overflow-hidden"
+>
+
+    <div class="absolute inset-0 contour pointer-events-none"></div>
+
+
+    <div class="max-w-7xl mx-auto px-6 lg:px-10 py-20 relative">
+
+        <div class="grid lg:grid-cols-2 gap-16 items-center">
+
+
+            <!-- TEXT -->
+
+            <div>
+
+                <div class="flex items-center gap-3 mb-7">
+
+                    <div class="gold-line"></div>
+
+                    <span class="text-xs uppercase tracking-[.22em] text-gold font-semibold">
+                        Forestry • Conservation • Environment
+                    </span>
+
+                </div>
+
+
+                <h1 class="display-font text-5xl sm:text-6xl lg:text-7xl leading-[1.03] text-forest">
+
+                    Exploring forests,
+
+                    <span class="italic text-moss">
+                        understanding landscapes,
+                    </span>
+
+                    creating meaningful impact.
+
+                </h1>
+
+
+                <p class="mt-7 max-w-2xl text-base lg:text-lg leading-8 text-navy/65">
+
+                    Fresh Graduate S1 Kehutanan Universitas Gadjah Mada
+                    dengan pengalaman dalam konservasi sumber daya alam,
+                    pengelolaan DAS, survei lapangan, analisis spasial,
+                    remote sensing, dan pengelolaan data lingkungan.
+
+                </p>
+
+
+                <div class="mt-9 flex flex-wrap gap-4">
+
+                    <a
+                        href="#projects"
+                        class="inline-flex items-center gap-3 bg-forest text-white px-6 py-3.5 text-sm font-medium hover:bg-darkforest transition"
+                    >
+
+                        Explore My Projects
+
+                        <i data-lucide="arrow-down-right" class="w-4 h-4"></i>
+
+                    </a>
+
+
+                    <a
+                        href="#contact"
+                        class="inline-flex items-center gap-3 border border-forest/20 text-forest px-6 py-3.5 text-sm font-medium hover:border-gold transition"
+                    >
+
+                        Contact Me
+
+                    </a>
+
+                </div>
+
+
+                <div class="mt-12 flex flex-wrap gap-7 text-xs text-navy/50">
+
+                    <span class="flex items-center gap-2">
+                        <i data-lucide="graduation-cap" class="w-4 h-4"></i>
+                        UGM — Forestry
+                    </span>
+
+                    <span class="flex items-center gap-2">
+                        <i data-lucide="leaf" class="w-4 h-4"></i>
+                        Conservation
+                    </span>
+
+                    <span class="flex items-center gap-2">
+                        <i data-lucide="map" class="w-4 h-4"></i>
+                        Spatial Analysis
+                    </span>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- HERO IMAGE -->
+
+            <div class="relative">
+
+                <div class="aspect-[4/5] max-w-lg mx-auto overflow-hidden">
+
+                    <img
+                        src="images/profile-field.jpg"
+                        alt="Yulia Dwi Azizah during forestry fieldwork"
+                        class="w-full h-full object-cover"
+                    >
+
+                </div>
+
+
+                <div class="absolute -right-5 -bottom-5 w-full h-full border border-gold/60 -z-10"></div>
+
+
+                <div class="absolute -left-6 bottom-8 bg-forest text-white px-5 py-4">
+
+                    <p class="text-[10px] uppercase tracking-[.2em] text-white/50">
+                        Focus
+                    </p>
+
+                    <p class="text-sm font-semibold mt-1">
+                        Forest & Environmental Management
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- ====================================================== -->
+<!-- ABOUT -->
+<!-- ====================================================== -->
+
+<section id="about" class="py-28 bg-white">
+
+    <div class="max-w-7xl mx-auto px-6 lg:px-10">
+
+        <div class="grid lg:grid-cols-[.65fr_1.35fr] gap-16">
+
+
+            <div>
+
+                <p class="text-xs uppercase tracking-[.25em] text-gold font-semibold">
+                    01 — About
+                </p>
+
+                <div class="gold-line mt-5"></div>
+
+                <h2 class="display-font text-4xl lg:text-5xl leading-tight mt-7 text-forest">
+
+                    A forestry graduate with a field-based perspective.
+
+                </h2>
+
+            </div>
+
+
+            <div>
+
+                <p class="text-lg lg:text-xl leading-8 text-navy/70">
+
+                    Saya merupakan lulusan S1 Kehutanan Universitas Gadjah Mada
+                    dengan IPK 3,74/4,00. Selama masa studi, saya memperoleh
+                    pengalaman melalui penelitian, kegiatan lapangan, praktikum,
+                    pengabdian masyarakat, dan organisasi.
+
+                </p>
+
+
+                <p class="mt-6 text-base leading-8 text-navy/60">
+
+                    Saya memiliki ketertarikan pada konservasi sumber daya hutan,
+                    pengelolaan daerah aliran sungai, pengelolaan lingkungan,
+                    analisis spasial, dan pemanfaatan data untuk mendukung
+                    pengambilan keputusan.
+
+                </p>
+
+
+                <div class="grid sm:grid-cols-3 gap-5 mt-12">
+
+
+                    <div class="p-6 bg-cream border border-forest/10">
+
+                        <i data-lucide="trees" class="w-6 h-6 text-forest"></i>
+
+                        <h3 class="font-semibold mt-5 text-forest">
+                            Conservation
+                        </h3>
+
+                        <p class="text-sm text-navy/55 mt-2 leading-6">
+                            Konservasi sumber daya alam dan pengelolaan kawasan.
+                        </p>
+
+                    </div>
+
+
+                    <div class="p-6 bg-cream border border-forest/10">
+
+                        <i data-lucide="map" class="w-6 h-6 text-forest"></i>
+
+                        <h3 class="font-semibold mt-5 text-forest">
+                            Spatial Analysis
+                        </h3>
+
+                        <p class="text-sm text-navy/55 mt-2 leading-6">
+                            GIS, remote sensing, dan analisis spasial.
+                        </p>
+
+                    </div>
+
+
+                    <div class="p-6 bg-cream border border-forest/10">
+
+                        <i data-lucide="droplets" class="w-6 h-6 text-forest"></i>
+
+                        <h3 class="font-semibold mt-5 text-forest">
+                            Watershed
+                        </h3>
+
+                        <p class="text-sm text-navy/55 mt-2 leading-6">
+                            Pengelolaan DAS dan sumber daya air.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- ====================================================== -->
+<!-- EXPERIENCE -->
+<!-- ====================================================== -->
+
+<section id="experience" class="py-28 bg-cream">
+
+    <div class="max-w-7xl mx-auto px-6 lg:px-10">
+
+
+        <div class="max-w-3xl mb-14">
+
+            <p class="text-xs uppercase tracking-[.25em] text-gold font-semibold">
+                02 — Experience
+            </p>
+
+            <div class="gold-line mt-5"></div>
+
+            <h2 class="display-font text-4xl lg:text-5xl mt-7 text-forest">
+                Learning through research and fieldwork.
+            </h2>
+
+        </div>
+
+
+
+        <div class="grid lg:grid-cols-2 gap-6">
+
+
+            <!-- EXPERIENCE 1 -->
+
+            <article class="bg-white border border-forest/10 p-8 photo-hover">
+
+                <p class="text-xs uppercase tracking-[.15em] text-gold font-semibold">
+                    Research
+                </p>
+
+                <h3 class="text-xl font-semibold text-forest mt-3">
+                    Anggota Penelitian
+                </h3>
+
+                <p class="text-sm text-navy/50 mt-1">
+                    Laboratorium Pengelolaan Daerah Aliran Sungai — UGM
+                </p>
+
+                <p class="text-xs text-navy/40 mt-2">
+                    Nov 2025 — Sekarang
+                </p>
+
+
+                <p class="mt-6 text-sm leading-7 text-navy/65">
+
+                    Terlibat dalam penelitian terkait konservasi air Goa
+                    Pulejajar di Desa Jepitu, Gunungkidul melalui integrasi
+                    analisis spasial, ekonomi, dan hidrometeorologis.
+
+                </p>
+
+
+                <ul class="mt-5 space-y-2 text-sm text-navy/60">
+
+                    <li>• Pengelolaan data lapangan dan spasial</li>
+
+                    <li>• Survei dan observasi lapangan</li>
+
+                    <li>• Verifikasi dan dokumentasi data</li>
+
+                    <li>• Koordinasi dengan tim penelitian</li>
+
+                </ul>
+
+            </article>
+
+
+
+            <!-- EXPERIENCE 2 -->
+
+            <article class="bg-white border border-forest/10 p-8 photo-hover">
+
+                <p class="text-xs uppercase tracking-[.15em] text-gold font-semibold">
+                    Conservation Area
+                </p>
+
+                <h3 class="text-xl font-semibold text-forest mt-3">
+                    Internship
+                </h3>
+
+                <p class="text-sm text-navy/50 mt-1">
+                    Balai Taman Nasional Karimunjawa
+                </p>
+
+                <p class="text-xs text-navy/40 mt-2">
+                    Jan — Feb 2025
+                </p>
+
+
+                <p class="mt-6 text-sm leading-7 text-navy/65">
+
+                    Melaksanakan kegiatan observasi, pengumpulan informasi,
+                    dokumentasi, dan pengamatan kondisi lingkungan di kawasan
+                    Taman Nasional Karimunjawa.
+
+                </p>
+
+
+                <ul class="mt-5 space-y-2 text-sm text-navy/60">
+
+                    <li>• Observasi vegetasi dan lingkungan</li>
+
+                    <li>• Dokumentasi kegiatan lapangan</li>
+
+                    <li>• Pengumpulan informasi kawasan</li>
+
+                    <li>• Bekerja dalam tim lapangan</li>
+
+                </ul>
+
+            </article>
+
+
+
+            <!-- EXPERIENCE 3 -->
+
+            <article class="bg-white border border-forest/10 p-8 photo-hover">
+
+                <p class="text-xs uppercase tracking-[.15em] text-gold font-semibold">
+                    Soil & Water Conservation
+                </p>
+
+                <h3 class="text-xl font-semibold text-forest mt-3">
+                    Koordinator Praktikum
+                </h3>
+
+                <p class="text-sm text-navy/50 mt-1">
+                    Konservasi Tanah dan Air — FKT UGM
+                </p>
+
+                <p class="text-xs text-navy/40 mt-2">
+                    Aug — Dec 2025
+                </p>
+
+
+                <ul class="mt-6 space-y-2 text-sm text-navy/60">
+
+                    <li>• Mengkoordinasikan 16 asisten</li>
+
+                    <li>• Mengelola kegiatan sekitar 300 praktikan</li>
+
+                    <li>• Menyusun jadwal dan pembagian tugas</li>
+
+                    <li>• Mengatur kebutuhan alat dan logistik</li>
+
+                </ul>
+
+            </article>
+
+
+
+            <!-- EXPERIENCE 4 -->
+
+            <article class="bg-white border border-forest/10 p-8 photo-hover">
+
+                <p class="text-xs uppercase tracking-[.15em] text-gold font-semibold">
+                    Community Development
+                </p>
+
+                <h3 class="text-xl font-semibold text-forest mt-3">
+                    Koordinator Mahasiswa Subunit
+                </h3>
+
+                <p class="text-sm text-navy/50 mt-1">
+                    KKN-PPM UGM Bentala Melayu
+                </p>
+
+                <p class="text-xs text-navy/40 mt-2">
+                    Jun — Aug 2025
+                </p>
+
+
+                <ul class="mt-6 space-y-2 text-sm text-navy/60">
+
+                    <li>• Memimpin 10 anggota subunit</li>
+
+                    <li>• Mengatur pelaksanaan program</li>
+
+                    <li>• Berkoordinasi dengan masyarakat</li>
+
+                    <li>• Menyusun dokumentasi dan laporan</li>
+
+                </ul>
+
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- ====================================================== -->
+<!-- PROJECTS -->
+<!-- ====================================================== -->
+
+<section id="projects" class="py-28 bg-white">
+
+    <div class="max-w-7xl mx-auto px-6 lg:px-10">
+
+
+        <div class="mb-14">
+
+            <p class="text-xs uppercase tracking-[.25em] text-gold font-semibold">
+                03 — Selected Projects
+            </p>
+
+            <div class="gold-line mt-5"></div>
+
+            <h2 class="display-font text-4xl lg:text-5xl mt-7 text-forest">
+                Places, landscapes & field studies.
+            </h2>
+
+            <p class="mt-5 max-w-2xl text-sm leading-7 text-navy/55">
+
+                Proyek yang merepresentasikan pengalaman saya dalam
+                kehutanan, konservasi, sumber daya air, analisis spasial,
+                dan kegiatan lapangan.
+
+            </p>
+
+        </div>
+
+
+
+        <div class="grid md:grid-cols-2 gap-8">
+
+
+            <!-- JEPITU -->
+
+            <article class="border border-forest/10 overflow-hidden photo-hover">
+
+                <div class="grid grid-cols-2 h-80">
+
+                    <div class="overflow-hidden">
+
+                        <img
+                            src="images/jepitu-01.jpg"
+                            alt="Jepitu fieldwork"
+                            class="w-full h-full object-cover"
+                        >
+
+                    </div>
+
+
+                    <div class="overflow-hidden">
+
+                        <img
+                            src="images/jepitu-02.jpg"
+                            alt="Jepitu karst landscape"
+                            class="w-full h-full object-cover"
+                        >
+
+                    </div>
+
+                </div>
+
+
+                <div class="p-7">
+
+                    <p class="text-xs uppercase tracking-[.15em] text-gold font-semibold">
+                        Water Resources • Karst Landscape
+                    </p>
+
+                    <h3 class="text-xl font-semibold text-forest mt-2">
+                        Water Balance & Water Sufficiency — Jepitu
+                    </h3>
+
+                    <p class="mt-4 text-sm leading-7 text-navy/60">
+
+                        Evaluasi neraca air dan proyeksi kecukupan air
+                        di Kalurahan Jepitu, Kapanewon Girisubo,
+                        Kabupaten Gunungkidul.
+
+                    </p>
+
+
+                    <div class="flex flex-wrap gap-2 mt-5">
+
+                        <span class="px-3 py-1 bg-cream text-xs">
+                            Water Balance
+                        </span>
+
+                        <span class="px-3 py-1 bg-cream text-xs">
+                            Survey
+                        </span>
+
+                        <span class="px-3 py-1 bg-cream text-xs">
+                            GIS
+                        </span>
+
+                        <span class="px-3 py-1 bg-cream text-xs">
+                            Climate Data
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+
+
+            <!-- PULEJAJAR -->
+
+            <article class="border border-forest/10 overflow-hidden photo-hover">
+
+                <div class="grid grid-cols-2 h-80">
+
+                    <div class="overflow-hidden">
+
+                        <img
+                            src="images/pulejajar-01.jpg"
+                            alt="Goa Pulejajar"
+                            class="w-full h-full object-cover"
+                        >
+
+                    </div>
+
+
+                    <div class="overflow-hidden">
+
+                        <img
+                            src="images/pulejajar-02.jpg"
+                            alt="Goa Pulejajar field research"
+                            class="w-full h-full object-cover"
+                        >
+
+                    </div>
+
+                </div>
+
+
+                <div class="p-7">
+
+                    <p class="text-xs uppercase tracking-[.15em] text-gold font-semibold">
+                        Conservation • Watershed
+                    </p>
+
+                    <h3 class="text-xl font-semibold text-forest mt-2">
+                        Goa Pulejajar Water Conservation
+                    </h3>
+
+                    <p class="mt-4 text-sm leading-7 text-navy/60">
+
+                        Penelitian mengenai konservasi air Goa Pulejajar
+                        melalui pendekatan spasial, ekonomi,
+                        dan hidrometeorologis.
+
+                    </p>
+
+
+                    <div class="flex flex-wrap gap-2 mt-5">
+
+                        <span class="px-3 py-1 bg-cream text-xs">
+                            Spatial Analysis
+                        </span>
+
+                        <span class="px-3 py-1 bg-cream text-xs">
+                            Field Survey
+                        </span>
+
+                        <span class="px-3 py-1 bg-cream text-xs">
+                            Water Conservation
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+
+
+            <!-- KARIMUNJAWA -->
+
+            <article class="border border-forest/10 overflow-hidden photo-hover">
+
+                <div class="grid grid-cols-2 h-80">
+
+                    <div class="overflow-hidden">
+
+                        <img
+                            src="images/karimunjawa-01.jpg"
+                            alt="Karimunjawa National Park"
+                            class="w-full h-full object-cover"
+                        >
+
+                    </div>
+
+
+                    <div class="overflow-hidden">
+
+                        <img
+                            src="images/karimunjawa-02.jpg"
+                            alt="Karimunjawa fieldwork"
+                            class="w-full h-full object-cover"
+                        >
+
+                    </div>
+
+                </div>
+
+
+                <div class="p-7">
+
+                    <p class="text-xs uppercase tracking-[.15em] text-gold font-semibold">
+                        Conservation Area
+                    </p>
+
+                    <h3 class="text-xl font-semibold text-forest mt-2">
+                        Karimunjawa National Park Internship
+                    </h3>
+
+                    <p class="mt-4 text-sm leading-7 text-navy/60">
+
+                        Pengalaman lapangan dalam kawasan konservasi
+                        melalui observasi lingkungan, vegetasi,
+                        tanah, dan dokumentasi kegiatan.
+
+                    </p>
+
+
+                    <div class="flex flex-wrap gap-2 mt-5">
+
+                        <span class="px-3 py-1 bg-cream text-xs">
+                            Conservation
+                        </span>
+
+                        <span class="px-3 py-1 bg-cream text-xs">
+                            Vegetation
+                        </span>
+
+                        <span class="px-3 py-1 bg-cream text-xs">
+                            Fieldwork
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+
+
+            <!-- FORESTRY PRACTICE -->
+
+            <article class="border border-forest/10 overflow-hidden photo-hover">
+
+                <div class="grid grid-cols-2 h-80">
+
+                    <div class="overflow-hidden">
+
+                        <img
+                            src="images/forestry-01.jpg"
+                            alt="Forestry field practice"
+                            class="w-full h-full object-cover"
+                        >
+
+                    </div>
+
+
+                    <div class="overflow-hidden">
+
+                        <img
+                            src="images/forestry-02.jpg"
+                            alt="Forest measurement practice"
+                            class="w-full h-full object-cover"
+                        >
+
+                    </div>
+
+                </div>
+
+
+                <div class="p-7">
+
+                    <p class="text-xs uppercase tracking-[.15em] text-gold font-semibold">
+                        Forestry Field Practice
+                    </p>
+
+                    <h3 class="text-xl font-semibold text-forest mt-2">
+                        Forestry Field Practice
+                    </h3>
+
+                    <p class="mt-4 text-sm leading-7 text-navy/60">
+
+                        Praktik lapangan kehutanan yang mencakup
+                        pengamatan vegetasi, pengukuran pohon,
+                        kondisi tanah, dan observasi ekosistem.
+
+                    </p>
+
+
+                    <div class="flex flex-wrap gap-2 mt-5">
+
+                        <span class="px-3 py-1 bg-cream text-xs">
+                            Vegetation Inventory
+                        </span>
+
+                        <span class="px-3 py-1 bg-cream text-xs">
+                            Tree Measurement
+                        </span>
+
+                        <span class="px-3 py-1 bg-cream text-xs">
+                            Soil
+                        </span>
+
+                        <span class="px-3 py-1 bg-cream text-xs">
+                            Field Observation
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- ====================================================== -->
+<!-- FIELD NOTES -->
+<!-- ====================================================== -->
+
+<section class="py-28 bg-forest text-white">
+
+    <div class="max-w-7xl mx-auto px-6 lg:px-10">
+
+
+        <div class="mb-14">
+
+            <p class="text-xs uppercase tracking-[.25em] text-gold font-semibold">
+                04 — Field Notes
+            </p>
+
+            <div class="gold-line mt-5"></div>
+
+            <h2 class="display-font text-4xl lg:text-5xl mt-7">
+                Behind the fieldwork.
+            </h2>
+
+            <p class="mt-5 max-w-xl text-sm leading-7 text-white/60">
+
+                A visual collection of forests, water, mapping,
+                and field activities throughout my forestry journey.
+
+            </p>
+
+        </div>
+
+
+
+        <div class="grid md:grid-cols-4 gap-4">
+
+
+            <!-- FOREST -->
+
+            <figure class="relative aspect-square overflow-hidden group">
+
+                <img
+                    src="images/field-forest.jpg"
+                    alt="Forest and vegetation"
+                    class="w-full h-full object-cover group-hover:scale-105 transition duration-700"
+                >
+
+                <figcaption class="absolute bottom-4 left-4">
+
+                    <span class="bg-white/90 text-forest px-3 py-1.5 text-xs font-medium">
+                        Forest & Vegetation
+                    </span>
+
+                </figcaption>
+
+            </figure>
+
+
+
+            <!-- WATER -->
+
+            <figure class="relative aspect-square overflow-hidden group">
+
+                <img
+                    src="images/field-water.jpg"
+                    alt="Water and watershed"
+                    class="w-full h-full object-cover group-hover:scale-105 transition duration-700"
+                >
+
+                <figcaption class="absolute bottom-4 left-4">
+
+                    <span class="bg-white/90 text-forest px-3 py-1.5 text-xs font-medium">
+                        Water & Watershed
+                    </span>
+
+                </figcaption>
+
+            </figure>
+
+
+
+            <!-- GIS -->
+
+            <figure class="relative aspect-square overflow-hidden group">
+
+                <img
+                    src="images/field-gis.jpg"
+                    alt="GIS and mapping"
+                    class="w-full h-full object-cover group-hover:scale-105 transition duration-700"
+                >
+
+                <figcaption class="absolute bottom-4 left-4">
+
+                    <span class="bg-white/90 text-forest px-3 py-1.5 text-xs font-medium">
+                        GIS & Mapping
+                    </span>
+
+                </figcaption>
+
+            </figure>
+
+
+
+            <!-- SURVEY -->
+
+            <figure class="relative aspect-square overflow-hidden group">
+
+                <img
+                    src="images/field-survey.jpg"
+                    alt="Forestry field survey"
+                    class="w-full h-full object-cover group-hover:scale-105 transition duration-700"
+                >
+
+                <figcaption class="absolute bottom-4 left-4">
+
+                    <span class="bg-white/90 text-forest px-3 py-1.5 text-xs font-medium">
+                        Field Survey
+                    </span>
+
+                </figcaption>
+
+            </figure>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- ====================================================== -->
+<!-- SKILLS -->
+<!-- ====================================================== -->
+
+<section id="skills" class="py-28 bg-cream">
+
+    <div class="max-w-7xl mx-auto px-6 lg:px-10">
+
+
+        <div class="grid lg:grid-cols-[.65fr_1.35fr] gap-16">
+
+
+            <div>
+
+                <p class="text-xs uppercase tracking-[.25em] text-gold font-semibold">
+                    05 — Technical Skills
+                </p>
+
+                <div class="gold-line mt-5"></div>
+
+                <h2 class="display-font text-4xl lg:text-5xl mt-7 text-forest">
+
+                    Tools for understanding landscapes.
+
+                </h2>
+
+            </div>
+
+
+
+            <div class="grid sm:grid-cols-2 gap-5">
+
+
+                <!-- FORESTRY -->
+
+                <div class="bg-white border border-forest/10 p-7">
+
+                    <i data-lucide="trees" class="w-6 h-6 text-forest"></i>
+
+                    <h3 class="font-semibold text-forest mt-5">
+                        Forestry & Conservation
+                    </h3>
+
+                    <div class="flex flex-wrap gap-2 mt-4">
+
+                        <span class="px-3 py-1.5 bg-cream text-xs">
+                            Conservation
+                        </span>
+
+                        <span class="px-3 py-1.5 bg-cream text-xs">
+                            Watershed Management
+                        </span>
+
+                        <span class="px-3 py-1.5 bg-cream text-xs">
+                            Field Survey
+                        </span>
+
+                        <span class="px-3 py-1.5 bg-cream text-xs">
+                            Environmental Management
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- GIS -->
+
+                <div class="bg-white border border-forest/10 p-7">
+
+                    <i data-lucide="map" class="w-6 h-6 text-forest"></i>
+
+                    <h3 class="font-semibold text-forest mt-5">
+                        GIS & Remote Sensing
+                    </h3>
+
+                    <div class="flex flex-wrap gap-2 mt-4">
+
+                        <span class="px-3 py-1.5 bg-cream text-xs">
+                            ArcGIS
+                        </span>
+
+                        <span class="px-3 py-1.5 bg-cream text-xs">
+                            QGIS
+                        </span>
+
+                        <span class="px-3 py-1.5 bg-cream text-xs">
+                            Google Earth Engine
+                        </span>
+
+                        <span class="px-3 py-1.5 bg-cream text-xs">
+                            Spatial Analysis
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- DATA -->
+
+                <div class="bg-white border border-forest/10 p-7">
+
+                    <i data-lucide="bar-chart-3" class="w-6 h-6 text-gold"></i>
+
+                    <h3 class="font-semibold text-forest mt-5">
+                        Environmental Data
+                    </h3>
+
+                    <div class="flex flex-wrap gap-2 mt-4">
+
+                        <span class="px-3 py-1.5 bg-cream text-xs">
+                            Microsoft Office
+                        </span>
+
+                        <span class="px-3 py-1.5 bg-cream text-xs">
+                            RStudio
+                        </span>
+
+                        <span class="px-3 py-1.5 bg-cream text-xs">
+                            IBM SPSS
+                        </span>
+
+                        <span class="px-3 py-1.5 bg-cream text-xs">
+                            Data Management
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- FIELD -->
+
+                <div class="bg-white border border-forest/10 p-7">
+
+                    <i data-lucide="clipboard-check" class="w-6 h-6 text-forest"></i>
+
+                    <h3 class="font-semibold text-forest mt-5">
+                        Field & Reporting
+                    </h3>
+
+                    <div class="flex flex-wrap gap-2 mt-4">
+
+                        <span class="px-3 py-1.5 bg-cream text-xs">
+                            Data Collection
+                        </span>
+
+                        <span class="px-3 py-1.5 bg-cream text-xs">
+                            Data Verification
+                        </span>
+
+                        <span class="px-3 py-1.5 bg-cream text-xs">
+                            Documentation
+                        </span>
+
+                        <span class="px-3 py-1.5 bg-cream text-xs">
+                            Reporting
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- ====================================================== -->
+<!-- LEADERSHIP -->
+<!-- ====================================================== -->
+
+<section class="py-28 bg-white">
+
+    <div class="max-w-7xl mx-auto px-6 lg:px-10">
+
+
+        <div class="max-w-2xl mb-14">
+
+            <p class="text-xs uppercase tracking-[.25em] text-gold font-semibold">
+                06 — Leadership & Organizations
+            </p>
+
+            <div class="gold-line mt-5"></div>
+
+            <h2 class="display-font text-4xl lg:text-5xl mt-7 text-forest">
+
+                Beyond academic work.
+
+            </h2>
+
+        </div>
+
+
+
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-5">
+
+
+            <div class="bg-cream border border-forest/10 p-7">
+
+                <p class="text-xs text-gold uppercase tracking-[.15em]">
+                    2025 — 2026
+                </p>
+
+                <h3 class="font-semibold text-forest mt-3">
+                    FORESTATION — FKT UGM
+                </h3>
+
+                <p class="text-sm text-navy/55 mt-2">
+                    Staf Pengembangan Sumber Daya Manusia
+                </p>
+
+            </div>
+
+
+            <div class="bg-cream border border-forest/10 p-7">
+
+                <p class="text-xs text-gold uppercase tracking-[.15em]">
+                    2024 — 2026
+                </p>
+
+                <h3 class="font-semibold text-forest mt-3">
+                    KP3 Wetland
+                </h3>
+
+                <p class="text-sm text-navy/55 mt-2">
+                    Anggota Khusus & Bendahara
+                </p>
+
+            </div>
+
+
+            <div class="bg-cream border border-forest/10 p-7">
+
+                <p class="text-xs text-gold uppercase tracking-[.15em]">
+                    2024 — 2025
+                </p>
+
+                <h3 class="font-semibold text-forest mt-3">
+                    SEGIGAMA
+                </h3>
+
+                <p class="text-sm text-navy/55 mt-2">
+                    Sekretaris I
+                </p>
+
+            </div>
+
+
+            <div class="bg-cream border border-forest/10 p-7">
+
+                <p class="text-xs text-gold uppercase tracking-[.15em]">
+                    2023 — 2025
+                </p>
+
+                <h3 class="font-semibold text-forest mt-3">
+                    IMAPRES
+                </h3>
+
+                <p class="text-sm text-navy/55 mt-2">
+                    Staf Manajemen Aset & Kewirausahaan
+                </p>
+
+            </div>
+
+
+            <div class="bg-cream border border-forest/10 p-7">
+
+                <p class="text-xs text-gold uppercase tracking-[.15em]">
+                    2023 — 2024
+                </p>
+
+                <h3 class="font-semibold text-forest mt-3">
+                    LEM FKT UGM
+                </h3>
+
+                <p class="text-sm text-navy/55 mt-2">
+                    Staf Pengembangan Sumber Daya Manusia
+                </p>
+
+            </div>
+
+
+            <div class="bg-forest text-white p-7">
+
+                <p class="text-xs text-gold uppercase tracking-[.15em]">
+                    Approach
+                </p>
+
+                <h3 class="display-font text-2xl mt-4">
+                    Observe.<br>
+                    Analyze.<br>
+                    Conserve.
+                </h3>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- ====================================================== -->
+<!-- RECOGNITION -->
+<!-- ====================================================== -->
+
+<section class="py-24 bg-forest text-white text-center">
+
+    <div class="max-w-3xl mx-auto px-6">
+
+        <i data-lucide="award" class="w-8 h-8 text-gold mx-auto"></i>
+
+        <p class="mt-6 text-xs uppercase tracking-[.2em] text-gold">
+            Recognition
+        </p>
+
+        <h2 class="display-font text-3xl lg:text-4xl mt-4">
+
+            Pemuda Berprestasi Kabupaten Wonogiri
+
+        </h2>
+
+        <p class="mt-4 text-sm text-white/55">
+
+            Dinas Kepemudaan, Olahraga, dan Pariwisata Kabupaten Wonogiri
+
+        </p>
+
+    </div>
+
+</section>
+
+
+
+<!-- ====================================================== -->
+<!-- CONTACT -->
+<!-- ====================================================== -->
+
+<section id="contact" class="py-28 bg-cream">
+
+    <div class="max-w-7xl mx-auto px-6 lg:px-10">
+
+        <div class="grid lg:grid-cols-[1fr_.8fr] gap-16 items-end">
+
+
+            <div>
+
+                <p class="text-xs uppercase tracking-[.25em] text-gold font-semibold">
+                    07 — Contact
+                </p>
+
+                <div class="gold-line mt-5"></div>
+
+                <h2 class="display-font text-5xl lg:text-7xl leading-tight mt-7 text-forest">
+
+                    Let's work on something
+
+                    <span class="italic text-moss">
+                        meaningful.
+                    </span>
+
+                </h2>
+
+                <p class="mt-7 max-w-xl text-base leading-8 text-navy/60">
+
+                    Terbuka untuk kesempatan profesional, kolaborasi penelitian,
+                    proyek kehutanan, lingkungan, konservasi, GIS,
+                    maupun kegiatan pengelolaan sumber daya alam.
+
+                </p>
+
+            </div>
+
+
+
+            <div class="space-y-4">
+
+
+                <!-- EMAIL -->
+
+                <a
+                    href="mailto:yuliadwiazizahh@gmail.com"
+                    class="flex items-center justify-between p-5 bg-white border border-forest/10 hover:border-gold transition"
+                >
+
+                    <div class="flex items-center gap-4">
+
+                        <div class="w-10 h-10 bg-forest text-white flex items-center justify-center">
+
+                            <i data-lucide="mail" class="w-4 h-4"></i>
+
+                        </div>
+
+                        <div>
+
+                            <p class="text-xs text-navy/40 uppercase tracking-[.15em]">
+                                Email
+                            </p>
+
+                            <p class="text-sm font-medium text-navy mt-1">
+                                yuliadwiazizahh@gmail.com
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                    <i data-lucide="arrow-up-right" class="w-4 h-4 text-navy/30"></i>
+
+                </a>
+
+
+
+                <!-- LINKEDIN -->
+
+                <a
+                    href="https://www.linkedin.com/in/yuliadwiazizah/"
+                    target="_blank"
+                    class="flex items-center justify-between p-5 bg-white border border-forest/10 hover:border-gold transition"
+                >
+
+                    <div class="flex items-center gap-4">
+
+                        <div class="w-10 h-10 bg-forest text-white flex items-center justify-center">
+
+                            <i data-lucide="linkedin" class="w-4 h-4"></i>
+
+                        </div>
+
+                        <div>
+
+                            <p class="text-xs text-navy/40 uppercase tracking-[.15em]">
+                                LinkedIn
+                            </p>
+
+                            <p class="text-sm font-medium text-navy mt-1">
+                                linkedin.com/in/yuliadwiazizah
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                    <i data-lucide="arrow-up-right" class="w-4 h-4 text-navy/30"></i>
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- ====================================================== -->
+<!-- FOOTER -->
+<!-- ====================================================== -->
+
+<footer class="bg-forest text-white">
+
+    <div class="max-w-7xl mx-auto px-6 lg:px-10 py-10 flex flex-col md:flex-row items-center justify-between gap-5">
+
+        <div>
+
+            <p class="font-semibold">
+                Yulia Dwi Azizah
+            </p>
+
+            <p class="text-xs text-white/40 mt-1">
+                Forestry • Conservation • Environment
+            </p>
+
+        </div>
+
+
+        <p class="text-xs text-white/35">
+            © 2026 Yulia Dwi Azizah
+        </p>
+
+
+        <a
+            href="#home"
+            class="w-10 h-10 border border-white/10 flex items-center justify-center hover:border-gold hover:text-gold transition"
+        >
+
+            <i data-lucide="arrow-up" class="w-4 h-4"></i>
+
+        </a>
+
+    </div>
+
+</footer>
+
+
+
+<!-- ====================================================== -->
+<!-- ICON SCRIPT -->
+<!-- ====================================================== -->
+
+<script>
+    lucide.createIcons();
+</script>
+
+
+</body>
+</html>
